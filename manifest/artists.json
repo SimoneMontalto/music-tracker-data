@@ -1,13 +1,13 @@
 {
     "schemaVersion": 1,
     "dataset": {
-        "version": 4,
-        "url": "https://github.com/SimoneMontalto/music-tracker-data/releases/download/artists-v4/artists.bin.gz",
-        "sha256": "4a65beea2fb2fb17b1e05e3ed8d52ebf7b58117e778223083c04d73373c585e7",
+        "version": 5,
+        "url": "https://github.com/SimoneMontalto/music-tracker-data/releases/download/artists-v5/artists.bin.gz",
+        "sha256": "a63260efd6dcb8b037f69e34031d47ca131ef1a6338523ca353c195cf7ef1628",
         "gzippedSizeBytes": 17825792,
         "decompressedSizeBytes": 49999431,
         "entryCount": 9999883,
         "minAppVersion": "2.3.7",
-        "generatedAt": "2026-09-02T08:55:00Z"
+        "generatedAt": "2026-10-02T08:59:00Z"
     }
 }
